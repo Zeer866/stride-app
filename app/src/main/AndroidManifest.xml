@@ -24,5 +24,9 @@
                 <data android:scheme="https"/>
             </intent-filter>
         </activity>
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="Ajustes"/>
     </application>
 </manifest>
